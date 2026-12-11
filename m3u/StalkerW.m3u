@@ -1,4 +1,8 @@
 ﻿#EXTM3U
+#EXTINF:-1 tvg-id=""tvg-logo=""tvg-chno=""group-title="Stalker",BrazzersTV Europe
+http://nexusconnects.org/play/live.php?mac=00:1B:79:51:0E:1E&stream=743597&extension=ts&play_token=y4enP7ggDt
+#EXTINF:-1 tvg-id=""tvg-logo=""tvg-chno=""group-title="Stalker",Hustler TV 
+http://nexusconnects.org/play/live.php?mac=00:1B:79:51:0E:1E&stream=743607&extension=ts&play_token=ponH04Ftta
 #EXTINF:-1 tvg-id=""tvg-logo="https://raw.githubusercontent.com/Mbuschi2101/IPTV/refs/heads/main/Picon/ard.png"tvg-chno=""group-title="Stalker",Das Erste
 plugin://plugin.video.zattoo_com/?mode=watch&id=ard&level=hd&drm=False
 #EXTINF:-1 tvg-id=""tvg-logo="https://raw.githubusercontent.com/Mbuschi2101/IPTV/refs/heads/main/Picon/zdf.png"tvg-chno=""group-title="Stalker",ZDF
